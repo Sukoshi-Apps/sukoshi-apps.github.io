@@ -176,15 +176,28 @@ li { margin: 0.35rem 0; }
   border: 2px solid var(--ai-indigo);
 }
 
-/* A quiet label, not a button: it isn't tappable, so it mustn't look like it is. */
-.coming-soon {
-  display: inline-block;
-  color: var(--ai-indigo);
-  font-weight: 600;
-  border-left: 4px solid var(--kinari-sand);
-  padding: 0.2rem 0 0.2rem 0.75rem;
-  margin: 0.5rem 0 1.5rem;
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 1.5rem 0 1.25rem;
 }
+.play-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch);
+  padding: 0 1.4rem;
+  border-radius: 999px;
+  background: var(--ai-indigo);
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: none;
+}
+.play-btn:hover { background: #263f69; }
+.play-btn:focus-visible { outline: 3px solid var(--ai-indigo); outline-offset: 3px; }
+.cta-meta { color: var(--ink-muted); font-size: 0.95rem; }
 
 .notice {
   background: var(--mist);
